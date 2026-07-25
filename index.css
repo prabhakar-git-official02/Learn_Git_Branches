@@ -1,0 +1,19 @@
+
+h1 {
+    color : green
+}
+
+p {
+    color :darkcyan
+}
+
+button {
+    background-color: deeppink;
+    padding: 10px;
+    padding-inline: 15px;
+    border-radius: 5px;
+    border: none;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
